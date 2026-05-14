@@ -37,7 +37,7 @@
 
 <table align="center">
 <tr>
-<td width="33%">
+<td width="38%">
 
 <a href="https://github.com/MarkielPL/AnotherArch-PC" style="text-decoration:none;">
 <div style="
@@ -59,7 +59,7 @@
 
 </td>
 
-<td width="33%">
+<td width="38%">
 
 <a href="https://github.com/MarkielPL/ArchArm7v-Rpi3B" style="text-decoration:none;">
 <div style="
@@ -81,7 +81,7 @@
 
 </td>
 
-<td width="33%">
+<td width="38%">
 
 <a href="https://github.com/MarkielPL/ConsVita" style="text-decoration:none;">
 <div style="
