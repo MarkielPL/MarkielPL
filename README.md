@@ -2,7 +2,7 @@
 <!-- 🔥 HERO -->
 <!-- ===================== -->
 
-
+<div align="center">
   <pre align="center">
       ___           ___           ___       ___       ___     
      /\__\         /\  \         /\__\     /\__\     /\  \    
@@ -17,239 +17,262 @@
      \/__/         \/__/         \/__/     \/__/     \/__/    
 </pre>
 
-<h1 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" /> I'm Markiel
-</h1>
+
+<h1> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="35" height="35" alt="Waving Hand" /> Hi, I'm Markiel </h1>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=00F7FF&center=true&vCenter=true&size=22&speed=35&pause=2500&cursor=true&width=650&lines=Arch+Linux+Enthusiast;Automation+%26+Self-hosting;Raspberry+Pi+%26+Proxmox;Building+cool+stuff" alt="Typing SVG" />
+
+<br>
 
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&size=22&speed=25&pause=3000&cursor=true&lines=Arch+Linux+Enthusiast;Automation+%26+Self-hosting;Building+cool+stuff"/>
-</p>
 
 
-<!-- ===================== -->
-<!-- 🚀 PROJECTS -->
-<!-- ===================== -->
 
-<!-- ===================== -->
-<!-- rząd I
-<!-- ===================== -->
 
-<h2 align="center">Projects</h2>
-
-<table align="center">
-<tr>
-<td width="38%">
-
-<a href="https://github.com/MarkielPL/AnotherArch-PC" style="text-decoration:none;">
-<div style="
-  border:1px solid #00ffff;
-  border-radius:12px;
-  padding:12px;
-  background-color:#0d1117;
-  color:white;
-">
-  <div style="display:flex; align-items:center;">
-    <img src="assets/ico/Arch_icon.svg" style="height:60px; width:60px; margin-right:12px;">
-    <div>
-      <strong>AnotherArch-PC</strong><br>
-      <span style="color:#8b949e;">Arch install guide (x86-64)</span>
-    </div>
-  </div>
 </div>
-</a>
+
+<!-- ========================================================= -->
+
+<!-- PROJECTS -->
+
+<!-- ========================================================= -->
+
+<h2 align="center">🚀 Projects</h2>
+
+<div align="center">
+
+<table> <tr>
+
+<td width="50%" valign="top">
+
+🏔️ AnotherArch-PC
+
+<a href="https://github.com/MarkielPL/AnotherArch-PC"> <img src="assets/ico/Arch_icon.svg" width="64" align="left" style="margin-right: 15px;"> </a>
+
+Arch Linux installation guide
+
+Complete installation and configuration guide for Arch Linux on x86-64 systems.
+
+<br clear="left">
+
+<a href="https://github.com/MarkielPL/AnotherArch-PC"> <img src="https://img.shields.io/badge/Repository-00F7FF?style=flat-square&logo=github&logoColor=black" alt="Repository"> </a>
 
 </td>
 
-<td width="38%">
+<td width="50%" valign="top">
 
-<a href="https://github.com/MarkielPL/ArchArm7v-Rpi3B" style="text-decoration:none;">
-<div style="
-  border:1px solid #ff4d4d;
-  border-radius:12px;
-  padding:12px;
-  background-color:#0d1117;
-  color:white;
-">
-  <div style="display:flex; align-items:center;">
-    <img src="assets/ico/rpi_logo.svg" style="height:60px; width:60px; margin-right:12px;">
-    <div>
-      <strong>ArchArm7v-Rpi3B</strong><br>
-      <span style="color:#8b949e;">Arch Linux on Raspberry Pi 3B+</span>
-    </div>
-  </div>
-</div>
-</a>
+🍓 ArchArm7v-Rpi3B
 
-</td>
+<a href="https://github.com/MarkielPL/ArchArm7v-Rpi3B"> <img src="assets/ico/rpi_logo.svg" width="64" align="left" style="margin-right: 15px;"> </a>
 
-<td width="38%">
+Arch Linux on Raspberry Pi 3B+
 
-<a href="https://github.com/MarkielPL/ConsVita" style="text-decoration:none;">
-<div style="
-  border:1px solid #a855f7;
-  border-radius:12px;
-  padding:12px;
-  background-color:#0d1117;
-  color:white;
-">
-  <div style="display:flex; align-items:center;">
-    <img src="assets/ico/telephone.svg" style="height:60px; width:60px; margin-right:12px;">
-    <div>
-      <strong>ConsVita</strong><br>
-      <span style="color:#8b949e;">Custom project Flutter/Dart</span>
-    </div>
-  </div>
-</div>
-</a>
-</td>
+A dedicated Arch Linux ARM setup and documentation project for Raspberry Pi 3B+.
 
-<td>
-<a href="https://github.com/MarkielPL/proxmox-on-raspberry/tree/main/trixie_3.6/kiosk" style="text-decoration:none;">
-<div style="
-  border:1px solid #a855f7;
-  border-radius:12px;
-  padding:12px;
-  background-color:#0d1117;
-  color:white;
-">
-  <div style="display:flex; align-items:center;">
-    <img src="https://icons.iconarchive.com/icons/xenatt/minimalism/128/App-Network-Monitor-icon.png" style="height:60px; width:60px; margin-right:12px;">
-    <div>
-      <strong>Kiosk/Monitor</strong><br>
-      <span style="color:#8b949e;">Raspberry Pi Kiosk Dashboard</span>
-    </div>
-  </div>
-</div>
-</a>
+<br clear="left">
+
+<a href="https://github.com/MarkielPL/ArchArm7v-Rpi3B"> <img src="https://img.shields.io/badge/Repository-ff4d4d?style=flat-square&logo=github&logoColor=white" alt="Repository"> </a>
+
 </td>
 
 </tr>
-</table>
 
-<!-- ===================== -->
-<!-- rząd II
-<!-- ===================== -->
-
-
-
-<!-- ===================== -->
-<!-- 🔻 SEPARATOR -->
-<!-- ===================== -->
-
-
-
-<!-- ===================== -->
-<!-- 🤖 EXTERNAL -->
-<!-- ===================== -->
-
-<h2 align="center">External Project</h2>
-
-<table align="center">
 <tr>
 
-<td align="center">
+<td width="50%" valign="top">
+
+📱 ConsVita
+
+<a href="https://github.com/MarkielPL/ConsVita"> <img src="assets/ico/telephone.svg" width="64" align="left" style="margin-right: 15px;"> </a>
+
+Flutter / Dart application
+
+Custom application project built around Flutter and Dart.
+
+<br clear="left">
+
+<a href="https://github.com/MarkielPL/ConsVita"> <img src="https://img.shields.io/badge/Repository-a855f7?style=flat-square&logo=github&logoColor=white" alt="Repository"> </a>
+
+</td>
+
+<td width="50%" valign="top">
+
+🖥️ Kiosk / Monitor
+
+<a href="https://github.com/MarkielPL/proxmox-on-raspberry/tree/main/trixie_3.6/kiosk"> <img src="https://icons.iconarchive.com/icons/xenatt/minimalism/128/App-Network-Monitor-icon.png" width="64" align="left" style="margin-right: 15px;"> </a>
+
+Raspberry Pi Kiosk Dashboard
+
+A modular terminal dashboard for Raspberry Pi with system monitoring, networking, sensors, disks, fan monitoring and Proxmox integration.
+
+<br clear="left">
+
+<a href="https://github.com/MarkielPL/proxmox-on-raspberry/tree/main/trixie_3.6/kiosk"> <img src="https://img.shields.io/badge/Repository-00F7FF?style=flat-square&logo=github&logoColor=black" alt="Repository"> </a>
+
+</td>
+
+</tr> </table>
+
+</div>
+
+<br>
+
+<!-- ========================================================= -->
+
+<!-- EXTERNAL PROJECTS -->
+
+<!-- ========================================================= -->
+
+<h2 align="center">🤖 External Projects</h2>
+
+<div align="center">
+
+<table> <tr>
+
+<td align="center" width="33%">
+
 <a href="https://github.com/MarkielPL/Tavris1">
-<img src="assets/ico/comfyui.svg" height="60"><br>
-<b>Tavris1</b><br>
+
+<img src="assets/ico/comfyui.svg" height="60" alt="Tavris1">
+
+<br>
+
+<b>Tavris1</b>
+
+<br>
+
 <sub>ComfyUI workflows</sub>
+
 </a>
+
 </td>
 
-<td align="center">
+<td align="center" width="33%">
+
 <a href="https://github.com/MarkielPL/github-readme-stats">
-<img src="assets/ico/stats.svg" height="60"><br>
-<b>GitHub Stats</b><br>
-<sub>GitHub Stats</sub>
+
+<img src="assets/ico/stats.svg" height="60" alt="GitHub Stats">
+
+<br>
+
+<b>GitHub Stats</b>
+
+<br>
+
+<sub>GitHub statistics</sub>
+
 </a>
+
 </td>
 
-<td align="center">
+<td align="center" width="33%">
+
 <a href="https://github.com/MarkielPL/proxmox-on-raspberry">
-<img src="assets/ico/AA.jpg" height="60"><br>
-<b>Automation Avenue</b><br>
+
+<img src="assets/ico/AA.jpg" height="60" alt="Automation Avenue">
+
+<br>
+
+<b>Automation Avenue</b>
+
+<br>
+
 <sub>PXVIRT Proxmox fork</sub>
+
 </a>
+
 </td>
 
+</tr> </table>
 
-
-<table align="center">
-<tr>
-
-<!-- ===================== -->
-<!-- 🔻 SEPARATOR -->
-<!-- ===================== -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1a1b27&height=3&section=header"/>
-</p>
+</div>
 
 <br>
 
-<!-- ===================== -->
-<!-- 📊 STATS -->
-<!-- ===================== -->
+<!-- ========================================================= -->
 
-<!--  <h2 align="center">📊 Stats</h2> -->
+<!-- SEPARATOR -->
 
-<!-- rząd 1 -->
-<p align="center">
-  <img height="165" src="https://github-readme-stats-u2py.vercel.app/api?username=MarkielPL&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats-u2py.vercel.app/api/top-langs/?username=MarkielPL&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&count_private=true"/>
-  
-</p>
+<!-- ========================================================= -->
 
-<!-- rząd 2 -->
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarkielPL&theme=tokyonight" width="663"/>
-    
+<div align="center">
 
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,100:7A5CFF&height=3&section=header" width="85%" alt="separator" />
+
+</div>
 
 <br>
 
-<!-- ===================== -->
-<!-- 🧠 TECH STACK -->
-<!-- ===================== -->
+<!-- ========================================================= -->
 
-<p align="center">
-<!--<p align="center"> -->
+<!-- STATS -->
 
-  <a href="https://www.linux.org/" target="_blank">
-    <img height="48" src="https://skillicons.dev/icons?i=linux&theme=dark" />
-  </a>
+<!-- ========================================================= -->
 
-  <a href="https://archlinux.org/" target="_blank">
-    <img height="48" src="https://skillicons.dev/icons?i=arch&theme=dark" />
-  </a>
+<h2 align="center">📊 GitHub Statistics</h2>
 
-  <a href="https://www.python.org/" target="_blank">
-    <img height="48" src="https://skillicons.dev/icons?i=python&theme=dark" />
-  </a>
+<div align="center">
 
-  <a href="https://www.docker.com/" target="_blank">
-    <img height="48" src="https://skillicons.dev/icons?i=docker&theme=dark" />
-  </a>
+<a href="https://github.com/MarkielPL">
 
-  <a href="https://www.gnu.org/software/bash/" target="_blank">
-    <img height="48" src="https://skillicons.dev/icons?i=bash&theme=dark" />
-  </a>
+<img height="170" src="https://github-readme-stats-u2py.vercel.app/api?username=MarkielPL&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 
-  <a href="https://git-scm.com/" target="_blank">
-    <img height="48" src="https://skillicons.dev/icons?i=git&theme=dark" />
-  </a>
+</a>
 
-  <a href="https://www.proxmox.com/en/" target="_blank">
-    <img height="48" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/proxmox.svg">
-  </a>
-   
-   
-<p align="center">
-  <img src="https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/assets/latte.png" width="800" />
-</p>
+<a href="https://github.com/MarkielPL">
 
-![](https://komarev.com/ghpvc/?username=MarkielPL&color=blue&style=plastic)
+<img height="170" src="https://github-readme-stats-u2py.vercel.app/api/top-langs/?username=MarkielPL&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&count_private=true" alt="Top Languages" />
 
-</p>
-</p>
+</a>
 
+<br><br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarkielPL&theme=tokyonight" width="850" alt="Profile Details" />
+
+</div>
+
+<br>
+
+<!-- ========================================================= -->
+
+<!-- TECH STACK -->
+
+<!-- ========================================================= -->
+
+<h2 align="center">🧠 Tech Stack</h2>
+
+<div align="center">
+
+<a href="https://www.linux.org/"> <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="50" alt="Linux"> </a>
+
+<a href="https://archlinux.org/"> <img src="https://skillicons.dev/icons?i=arch&theme=dark" height="50" alt="Arch Linux"> </a>
+
+<a href="https://www.python.org/"> <img src="https://skillicons.dev/icons?i=python&theme=dark" height="50" alt="Python"> </a>
+
+<a href="https://www.docker.com/"> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="50" alt="Docker"> </a>
+
+<a href="https://www.gnu.org/software/bash/"> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="50" alt="Bash"> </a>
+
+<a href="https://git-scm.com/"> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="50" alt="Git"> </a>
+
+<a href="https://www.proxmox.com/en/"> <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/proxmox.svg" height="50" alt="Proxmox" /> </a>
+
+</div>
+
+<br>
+
+<!-- ========================================================= -->
+
+<!-- FOOTER -->
+
+<!-- ========================================================= -->
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/assets/latte.png" width="850" alt="Linux desktop" />
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=MarkielPL&color=blue&style=plastic" alt="Profile views" />
+
+</div>
