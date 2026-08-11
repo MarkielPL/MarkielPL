@@ -102,6 +102,24 @@
 </div>
 </a>
 
+<a href="https://github.com/MarkielPL/proxmox-on-raspberry/tree/main/trixie_3.6/kiosk" style="text-decoration:none;">
+<div style="
+  border:1px solid #a855f7;
+  border-radius:12px;
+  padding:12px;
+  background-color:#0d1117;
+  color:white;
+">
+  <div style="display:flex; align-items:center;">
+    <img src="https://icons.iconarchive.com/icons/xenatt/minimalism/128/App-Network-Monitor-icon.png" style="height:60px; width:60px; margin-right:12px;">
+    <div>
+      <strong>Kiosk/Monitor</strong><br>
+      <span style="color:#8b949e;">Raspberry Pi Kiosk Dashboard</span>
+    </div>
+  </div>
+</div>
+</a>
+
 </td>
 </tr>
 </table>
