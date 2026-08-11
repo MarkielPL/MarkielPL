@@ -101,7 +101,9 @@
   </div>
 </div>
 </a>
+</td>
 
+<td>
 <a href="https://github.com/MarkielPL/proxmox-on-raspberry/tree/main/trixie_3.6/kiosk" style="text-decoration:none;">
 <div style="
   border:1px solid #a855f7;
@@ -119,8 +121,8 @@
   </div>
 </div>
 </a>
-
 </td>
+
 </tr>
 </table>
 
