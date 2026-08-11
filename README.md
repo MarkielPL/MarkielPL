@@ -21,14 +21,6 @@
 <h1> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="35" height="35" alt="Waving Hand" /> Hi, I'm Markiel </h1>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=00F7FF&center=true&vCenter=true&size=22&speed=35&pause=2500&cursor=true&width=650&lines=Arch+Linux+Enthusiast;Automation+%26+Self-hosting;Raspberry+Pi+%26+Proxmox;Building+cool+stuff" alt="Typing SVG" />
-
-<br>
-
-
-
-
-
-
 </div>
 
 <!-- ========================================================= -->
@@ -37,7 +29,7 @@
 
 <!-- ========================================================= -->
 
-<h2 align="center">🚀 Projects</h2>
+<h2 align="center">Projects</h2>
 
 <div align="center">
 
@@ -115,7 +107,6 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 </div>
 
-<br>
 
 <!-- ========================================================= -->
 
@@ -123,7 +114,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <!-- ========================================================= -->
 
-<h2 align="center">🤖 External Projects</h2>
+<h2 align="center">External Projects</h2>
 
 <div align="center">
 
@@ -196,12 +187,9 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 <!-- ========================================================= -->
 
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,100:7A5CFF&height=3&section=header" width="85%" alt="separator" />
-
 </div>
 
-<br>
 
 <!-- ========================================================= -->
 
@@ -209,24 +197,16 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <!-- ========================================================= -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">GitHub Statistics</h2>
 
 <div align="center">
 
 <a href="https://github.com/MarkielPL">
 
-<img height="170" src="https://github-readme-stats-u2py.vercel.app/api?username=MarkielPL&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-
-</a>
-
+<img height="170" src="https://github-readme-stats-u2py.vercel.app/api?username=MarkielPL&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" /></a>
 <a href="https://github.com/MarkielPL">
-
 <img height="170" src="https://github-readme-stats-u2py.vercel.app/api/top-langs/?username=MarkielPL&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&count_private=true" alt="Top Languages" />
-
 </a>
-
-<br><br>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarkielPL&theme=tokyonight" width="850" alt="Profile Details" />
 
 </div>
@@ -239,22 +219,16 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <!-- ========================================================= -->
 
-<h2 align="center">🧠 Tech Stack</h2>
+<h2 align="center"> Tech Stack</h2>
 
 <div align="center">
 
 <a href="https://www.linux.org/"> <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="50" alt="Linux"> </a>
-
 <a href="https://archlinux.org/"> <img src="https://skillicons.dev/icons?i=arch&theme=dark" height="50" alt="Arch Linux"> </a>
-
 <a href="https://www.python.org/"> <img src="https://skillicons.dev/icons?i=python&theme=dark" height="50" alt="Python"> </a>
-
 <a href="https://www.docker.com/"> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="50" alt="Docker"> </a>
-
 <a href="https://www.gnu.org/software/bash/"> <img src="https://skillicons.dev/icons?i=bash&theme=dark" height="50" alt="Bash"> </a>
-
 <a href="https://git-scm.com/"> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="50" alt="Git"> </a>
-
 <a href="https://www.proxmox.com/en/"> <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/proxmox.svg" height="50" alt="Proxmox" /> </a>
 
 </div>
@@ -266,13 +240,14 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 <!-- FOOTER -->
 
 <!-- ========================================================= -->
+<!-- [![GitHub](https://img.shields.io/badge/GitHub-MarkielPL-0d1117?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/MarkielPL) -->
+<!-- [![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge\&logo=linux\&logoColor=FCC624)](https://www.linux.org/)
+[![Arch Linux](https://img.shields.io/badge/Arch_Linux-0d1117?style=for-the-badge\&logo=archlinux\&logoColor=1793D1)](https://archlinux.org/) -->
 
-<div align="center">
 
+<div>
 <img src="https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/assets/latte.png" width="850" alt="Linux desktop" />
-
 <br><br>
-
 <img src="https://komarev.com/ghpvc/?username=MarkielPL&color=blue&style=plastic" alt="Profile views" />
 
 </div>
