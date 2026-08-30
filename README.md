@@ -99,7 +99,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <br clear="left">
 
-<a href="https://github.com/MarkielPL/proxmox-on-raspberry/tree/main/trixie_3.6/kiosk"> <img src="https://img.shields.io/badge/Repository-00F7FF?style=flat-square&logo=github&logoColor=black" alt="Repository"> </a>
+<a href="https://github.com/MarkielPL/proxmox-on-raspberry/tree/main/trixie_13.6/kiosk"> <img src="https://img.shields.io/badge/Repository-00F7FF?style=flat-square&logo=github&logoColor=black" alt="Repository"> </a>
 
 </td>
 
