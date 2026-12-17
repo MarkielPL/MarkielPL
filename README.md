@@ -178,6 +178,40 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 </div>
 
+
+<br>
+
+<sub>gitdiagram</sub>
+
+</a>
+
+</td>
+
+<td align="center" width="33%">
+
+<a href="https://github.com/MarkielPL/gitdiagram">
+
+<img src="https://github.com/MarkielPL/gitdiagram/blob/main/docs/readme_logo.png" height="60" alt="Visualize any codebase">
+
+<br>
+
+<b>Automation Avenue</b>
+
+<br>
+
+<sub>PXVIRT Proxmox fork</sub>
+
+</a>
+
+</td>
+
+</tr> </table>
+
+</div>
+
+
+
+
 <br>
 
 <!-- ========================================================= -->
