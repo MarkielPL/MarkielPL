@@ -130,8 +130,6 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <b>Tavris1</b>
 
-<br>
-
 <sub>ComfyUI workflows</sub>
 
 </a>
@@ -148,8 +146,6 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <b>GitHub Stats</b>
 
-<br>
-
 <sub>GitHub statistics</sub>
 
 </a>
@@ -161,10 +157,6 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 <a href="https://github.com/MarkielPL/proxmox-on-raspberry">
 
 <img src="assets/ico/AA.jpg" height="60" alt="Automation Avenue">
-
-<br>
-
-<b>Automation Avenue</b>
 
 <br>
 
@@ -193,8 +185,6 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 <br>
 
 <b>Automation Avenue</b>
-
-<br>
 
 <sub>Visualize any codebase</sub>
 
