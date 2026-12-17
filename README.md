@@ -180,7 +180,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <a href="https://github.com/MarkielPL/gitdiagram">
 
-<img src="https://github.com/MarkielPL/gitdiagram/blob/main/docs/readme_logo.png" height="60" alt="Visualize any codebase">
+<img src="https://github.com/MarkielPL/gitdiagram/blob/main/docs/readme_logo_dark.png" height="60" alt="Visualize any codebase">
 
 <br>
 
