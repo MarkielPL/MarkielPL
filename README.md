@@ -196,7 +196,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <br>
 
-<sub>PXVIRT Proxmox fork</sub>
+<sub>Visualize any codebase</sub>
 
 </a>
 
