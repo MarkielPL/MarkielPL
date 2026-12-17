@@ -194,9 +194,6 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 </div>
 
-
-
-
 <br>
 
 <!-- ========================================================= -->
