@@ -184,8 +184,6 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <br>
 
-<b>Automation Avenue</b>
-
 <sub>Visualize any codebase</sub>
 
 </a>
