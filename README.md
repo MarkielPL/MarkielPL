@@ -120,7 +120,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 <table> <tr>
 
-<td align="center" width="33%">
+<td align="center" width="25%">
 
 <a href="https://github.com/MarkielPL/Tavris1">
 
@@ -138,7 +138,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 </td>
 
-<td align="center" width="33%">
+<td align="center" width="25%">
 
 <a href="https://github.com/MarkielPL/github-readme-stats">
 
@@ -156,7 +156,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 </td>
 
-<td align="center" width="33%">
+<td align="center" width="25%">
 
 <a href="https://github.com/MarkielPL/proxmox-on-raspberry">
 
@@ -184,7 +184,7 @@ A modular terminal dashboard for Raspberry Pi with system monitoring, networking
 
 </td>
 
-<td align="center" width="33%">
+<td align="center" width="25%">
 
 <a href="https://github.com/MarkielPL/gitdiagram">
 
